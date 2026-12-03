@@ -1,14 +1,15 @@
 version: 1
+display-name: daily-driver-DEMO
 description: Sonnet for everyday work, Haiku for small edits, Opus for deep debugging.
 routes:
   - name: everyday
-    model: sonnet
+    model: claude-sonnet-5.5
     effort: medium
     when: Everyday coding tasks, such as adding a small feature or answering a question about the code.
   - name: quick
-    model: haiku
+    model: claude-haiku-4.5
     when: Small, well-defined edits and quick lookups, such as a rename, a typo, or where something is defined.
   - name: deep
-    model: opus
+    model: claude-opus-5.5
     effort: high
     when: Debugging a failure or changing behavior across several files, including finding the root cause first.

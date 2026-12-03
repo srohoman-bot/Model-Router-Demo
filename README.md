@@ -31,7 +31,7 @@ npm start       # http://localhost:3000
 ## デモの進め方
 
 1. このフォルダーを VS Code で開く
-2. `Chat: Manage Language Models` → **Model Routers** → **Add Router** で `daily-driver` を作る
+2. `Chat: Manage Language Models` → **Model Routers** → **Add Router** で `daily-driver-DEMO` を作る
 3. 作ったルーターを選んで、軽い依頼・重い依頼を送り、ルーティング行を見る
 
 フォームに入れる値、依頼文、期待する route、記録表は [docs/DEMO.md](docs/DEMO.md) にあります。
@@ -40,12 +40,12 @@ npm start       # http://localhost:3000
 
 | パス | 内容 |
 | ---- | ---- |
-| `router/daily-driver.model-router.yaml` | フォームで作ったときの「できあがり」の見本（everyday / quick / deep の3 route） |
+| `router/daily-driver-demo.model-router.yaml` | フォームで作ったときの「できあがり」の見本（everyday / quick / deep の3 route。`display-name` と正確なモデル ID が入る） |
 | `scripts/install-router.sh` | 見本を `~/.agents/model-routers/` にコピーする（すでにあれば止まる。`--force` で上書き） |
-| `scripts/reset-router.sh` | `daily-driver` を退避して、ルーターが 0 件の状態に戻す |
+| `scripts/reset-router.sh` | `daily-driver-demo` を退避して、ルーターが 0 件の状態に戻す |
 | `docs/DEMO.md` | デモ手順、依頼文、記録表、不具合の答え合わせ |
 
-> YAML の `sonnet` / `haiku` / `opus` は、自分のアカウントで使えるモデルに合わせてください。使えない route は飛ばされます。チャットで `/model-router` に「このルーターを check して」と頼むと、使えるモデルの一覧も出ます。
+> YAML の `claude-sonnet-5.5` / `claude-haiku-4.5` / `claude-opus-5.5` は、自分のアカウントで使えるモデルに合わせてください。使えない route は飛ばされます。チャットで `/model-router` に「このルーターを check して」と頼むと、使えるモデルの一覧も出ます。
 
 ## API
 
