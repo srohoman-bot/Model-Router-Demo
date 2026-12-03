@@ -1,0 +1,14 @@
+{
+  "name": "model-router-demo",
+  "version": "1.0.0",
+  "description": "VS Code 1.149 の Model router 設定エディタを試すための、小さな Todo API（依存パッケージなし）",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}

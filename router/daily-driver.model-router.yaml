@@ -1,0 +1,14 @@
+version: 1
+description: Sonnet for everyday work, Haiku for small edits, Opus for deep debugging.
+routes:
+  - name: everyday
+    model: sonnet
+    effort: medium
+    when: Everyday coding tasks, such as adding a small feature or answering a question about the code.
+  - name: quick
+    model: haiku
+    when: Small, well-defined edits and quick lookups, such as a rename, a typo, or where something is defined.
+  - name: deep
+    model: opus
+    effort: high
+    when: Debugging a failure or changing behavior across several files, including finding the root cause first.
